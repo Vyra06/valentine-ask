@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css"/>
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <title>ZooZooBear Letter</title>
+    
+
+</head>
+<body>
+    <!--   Envelope screen -->
+    <div id="envelope-container">
+        <img src="images/envelope.png" alt="Envelope" id="envelope"/>
+        <p>♡ Letter for Zuzu</p>
+    </div>
+
+    <!-- Letter Screen -->
+     <div id="letter-container">
+        <div class="letter-stage">
+            <div id="video-placeholder" class="video-placeholder" aria-label="Video placeholder" style="display: none">
+                <video height="600" width="350" controls>
+                    <source src="images/hammoc.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="letter-window">
+                <div id="flipbook-container" class="flipbook-container" style="display: none">
+                    <div id="hedlinecontainer">
+                        <div id="shine">Happy Valentine's Day</div>
+                    </div>
+                    <div class="gallery" id="flipbook-gallery" aria-label="Flipbook gallery"></div>
+                    <p class="flipbook-hint">Tap the photo to flip</p>
+                </div>
+
+                <div class="letter-content">
+                    <h1 id="letter-title">Will you be my valentine?</h1>
+                    <img src="images/cat_heart.gif" class="cat" id="letter-cat"/>
+
+                    <div class="buttons" id="letter-buttons">
+                        <img src="images/yes.png" class="btn yes-btn" alt="Yes" />
+                    </div>
+
+                    <div class="no-wrapper">
+                        <img src="images/no.png" class="btn no-btn" alt="No"/>
+                    </div>
+
+                    <p id="final-text" class="final-text" style="display: none">
+                        <strong>Valentine Date:</strong> Inmigrante
+                    </p>
+                </div>
+            </div>
+        </div>
+     </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
